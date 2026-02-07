@@ -1,0 +1,15 @@
+build/
+bin/
+
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+*.exe
+*.dll
+*.pdb
+
+.DS_Store
+Thumbs.db

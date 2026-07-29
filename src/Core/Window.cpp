@@ -73,3 +73,7 @@ int window::GetHeight(){return m_Height;}
 std::string window::GetName(){return name;}
 
 bool window::IsValid() const{return InitCorrect;}
+
+GLFWwindow *window::GetNativeWindow() const{
+    return m_MainWindow;
+}

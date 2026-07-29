@@ -27,7 +27,7 @@ unsigned int Shader::CompileShader(const char* code, unsigned int type){
     if(!sucessShader){
         glGetShaderInfoLog(ShaderID, 512, nullptr, infoLogShader);
         std::cout << infoLogShader << std::endl;
-        return 1;
+        return 0;
     }
 
     return ShaderID;

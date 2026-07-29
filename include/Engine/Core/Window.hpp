@@ -17,6 +17,7 @@ public:
     void SetWidth(int SWidth);
     void SetHeight(int SHeight);
     void SetName(std::string SName);
+    GLFWwindow* GetNativeWindow() const;
 
     int GetWidth();
     int GetHeight();

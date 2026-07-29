@@ -8,7 +8,7 @@ Application::Application(){
    m_Window = new window();
    m_Renderer = new Renderer();
 }
-// desconstrutor (obvio) deleta tudo liberando memoria
+// desconstrutor deleta tudo liberando memoria
 
 Application::~Application(){
     delete m_Window;

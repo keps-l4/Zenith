@@ -27,4 +27,4 @@ Atualmente em fase de estruturação inicial e configuração de ambiente. Para 
 
 ---
 Desenvolvido por keps-l4 como projeto de aprendizado.
-obs: segundo repositorio porque fiz besteira com gitignore do primeiro 0:
+obs: segundo repositorio porque fiz besteira
